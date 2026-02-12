@@ -28,22 +28,6 @@ export function PhotoSlideshow({ photos, onComplete }: PhotoSlideshowProps) {
     return () => clearInterval(timer);
   }, [autoPlay, photos.length, onComplete]);
 
-  const handleNext = () => {
-    setAutoPlay(false);
-    setCurrentIndex((prev) => {
-      if (prev === photos.length - 1) {
-        onComplete?.();
-        return prev;
-      }
-      return prev + 1;
-    });
-  };
-
-  const handlePrev = () => {
-    setAutoPlay(false);
-    setCurrentIndex((prev) => (prev === 0 ? photos.length - 1 : prev - 1));
-  };
-
   const isLastPhoto = currentIndex === photos.length - 1;
 
   return (
