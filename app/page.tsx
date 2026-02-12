@@ -17,7 +17,7 @@ import {
 const GIFT_ARRIVAL_DATE = "2026-02-24";
 
 // Your sweet message to her
-const SWEET_MESSAGE = `Darlina,
+const SWEET_MESSAGE = `Darlina baby,
 
 These days without you feel incomplete, but knowing you're thinking of me 
 makes every moment a little sweeter. 
@@ -33,7 +33,7 @@ to how much I care about you.
 Every day with you (even from afar) makes me happier than I could ever say. 
 I can't wait to be with you and make up for all this distance.
 
-So, Darlina... will you be my Valentine? 💕`;
+So, Baby... will you be my Valentine? 💕`;
 
 // Add your photos with her here (URLs)
 // You can use: public images, imgur links, or your own hosted images

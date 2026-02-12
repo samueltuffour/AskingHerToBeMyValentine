@@ -31,7 +31,7 @@ export function PhotoSlideshow({ photos, onComplete }: PhotoSlideshowProps) {
   const isLastPhoto = currentIndex === photos.length - 1;
 
   return (
-    <div className="flex flex-col items-center justify-center gap-6 max-w-2xl mx-auto">
+    <div className="flex flex-col items-center justify-center gap-6 max-w-3xl mx-auto">
       <div className="relative w-full aspect-video rounded-2xl overflow-hidden shadow-2xl border-4 border-white/30 backdrop-blur">
         {photos.length > 0 ? (
           <div className="relative w-full h-full">
